@@ -1,0 +1,15 @@
+# Node & build artifacts
+node_modules/
+dist/
+build/
+.DS_Store
+Thumbs.db
+
+# Secrets (none should be committed here)
+.env
+*.secret
+*.secrets
+
+# Placeholder assets folder
+assets/
+!assets/.gitkeep
